@@ -1,10 +1,16 @@
-# V9968 Board Rev2 Case
+# V9968ボード非公式ケース / Unofficial V9968 Board Case
 
-HRA氏のV9968ボードRev2に対応した、ネジレス設計の3Dプリント用ケースです。上蓋（Top）と底ケース（Bottom）のモデルを公開しています。
+HRA氏のV9968ボード用の非公式3Dプリントケースです。ネジレス設計です。上蓋（Top）と底ケース（Bottom）のモデルを公開しています。
 
-A screwless, 3D-printable case designed for HRA's V9968 Board Rev2. Models for the top cover and bottom case are provided.
+An unofficial, screwless, 3D-printable case for HRA's V9968 board. Models for the top cover and bottom case are provided.
 
 ## ダウンロード / Downloads
+
+### Rev2
+
+以下のモデルはV9968ボードRev2用です。他のリビジョンへの適合は確認していません。
+
+The following models are for V9968 Board Rev2. Compatibility with other revisions has not been verified.
 
 | 部品 / Part | STL | 3MF |
 | --- | --- | --- |
