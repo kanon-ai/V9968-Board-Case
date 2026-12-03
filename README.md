@@ -17,6 +17,18 @@ The following models are for V9968 Board Rev2. Compatibility with other revision
 | 上蓋 / Top cover | [Top.stl](STL/V9968_Board_Rev2_Case_Top.stl) | [Top.3mf](3MF/V9968_Board_Rev2_Case_Top.3mf) |
 | 底ケース / Bottom case | [Bottom.stl](STL/V9968_Board_Rev2_Case_Bottom.stl) | [Bottom.3mf](3MF/V9968_Board_Rev2_Case_Bottom.3mf) |
 
+### Rev4
+
+以下のモデルはV9968ボードRev4用です。下部はオーディオ端子付きケースとシンプルケースの2種類です。上部（ふた）は両方に共通です。
+
+The following models are for V9968 Board Rev4. Choose either the bottom case with an audio connector opening or the simple bottom case. Both use the same top cover.
+
+| 部品 / Part | STL | 3MF |
+| --- | --- | --- |
+| オーディオ端子付きケース 下部 / Bottom case with audio connector opening | [STL](STL/V9968_Board_Rev4_Audio_Case_Bottom.stl) | [3MF](3MF/V9968_Board_Rev4_Audio_Case_Bottom.3mf) |
+| シンプルケース 下部 / Simple bottom case | [STL](STL/V9968_Board_Rev4_Simple_Case_Bottom.stl) | [3MF](3MF/V9968_Board_Rev4_Simple_Case_Bottom.3mf) |
+| 共通の上部（ふた） / Shared top cover | [STL](STL/V9968_Board_Rev4_Case_Top.stl) | [3MF](3MF/V9968_Board_Rev4_Case_Top.3mf) |
+
 単位はmmです。STLを読み込む際もmmとして扱ってください。
 
 Dimensions are in millimeters. Import the STL files using millimeters as the unit.
@@ -40,6 +52,10 @@ Dimensions and fit may vary depending on the printer, material, and print settin
 This repository does not provide validation results for specific printers, materials, or print settings.
 
 ## 利用条件 / License
+
+Rev2・Rev4のすべての配布モデルに、以下の利用条件と免責事項が共通で適用されます。
+
+The following license terms and disclaimer apply equally to all distributed Rev2 and Rev4 models.
 
 本ケースの配布データは [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/deed.ja) で提供します。法令上認められる最大限の範囲で、提供者が保有する著作権および関連する権利を放棄します。
 
